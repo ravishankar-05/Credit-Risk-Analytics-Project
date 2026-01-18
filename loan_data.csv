@@ -1,0 +1,29 @@
+applicant_id,name,monthly_income,monthly_debt,credit_score,loan_type
+101,Ravi Kumar,5000,1200,750,Personal
+102,Priya Sharma,4000,2500,620,Credit Card
+103,Amit Singh,3000,600,800,Personal
+104,Sneha Verma,7000,4000,580,Home Loan
+105,Vikram Das,4500,2000,690,Personal
+106,Rahul Jain,8000,1000,720,Car Loan
+107,Anjali Mehta,3500,1800,600,Personal
+108,Rohit Khanna,6000,3500,640,Credit Card
+109,Karan Gupta,9000,500,810,Home Loan
+110,Meera Reddy,4200,2000,630,Personal
+111,Suresh Patel,12000,3000,780,Car Loan
+112,Neha Singh,5500,2200,660,Credit Card
+113,Arjun Nair,3000,1500,590,Personal
+114,Pooja Joshi,7500,1000,740,Home Loan
+115,Rohan Malhotra,6200,3100,680,Personal
+116,Divya Krishnan,4800,900,710,Education Loan
+117,Varun Chawla,15000,5000,790,Home Loan
+118,Isha Kapoor,3800,2500,600,Personal
+119,Manish Verma,5100,2000,645,Car Loan
+120,Aditi Rao,8500,1200,760,Credit Card
+121,Kabir Bedi,2500,1000,550,Personal
+122,Sanya Mir,9500,4000,725,Home Loan
+123,Deepak Sharma,6000,1800,695,Personal
+124,Tara Sutaria,11000,2000,820,Credit Card
+125,Vicky Kaushal,4000,2800,580,Personal
+126,Kiara Advani,7200,1500,750,Car Loan
+127,Sidharth M,5300,2600,640,Personal
+128,Alia B,14000,4500,800,Home Loan
